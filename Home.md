@@ -7,3 +7,4 @@ A list of challenge exercises for progression through fitness levels will also b
 A calorie and macronutrient calculator are also featured on our website! These should give a guide as to what a user should be eating in a day. 
 
 A user can also signup and login to their account which saves their fitness level, calorie intake and macronutrients.
+[PPIT Project Documentation.pdf](https://github.com/T1M00R/PPIT-Project/files/11353809/PPIT.Project.Documentation.pdf)
